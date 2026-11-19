@@ -1,0 +1,31 @@
+{
+  "dt": {
+    "max_depth": 8,
+    "min_samples_leaf": 1
+  },
+  "rf": {
+    "n_estimators": 300,
+    "max_depth": 12,
+    "min_samples_leaf": 1
+  },
+  "hgb": {
+    "learning_rate": 0.1,
+    "max_depth": null,
+    "max_iter": 400
+  },
+  "gcn": {
+    "hidden": 128,
+    "layers": 2,
+    "lr": 0.005,
+    "drop": 0.3,
+    "epochs": 200
+  },
+  "gat": {
+    "hidden": 64,
+    "layers": 3,
+    "heads": 2,
+    "lr": 0.005,
+    "drop": 0.3,
+    "epochs": 200
+  }
+}

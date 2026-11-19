@@ -1,0 +1,7 @@
+variant,mean,std,delta_vs_full
+"Full (best GNN, all features)",0.513,0.027,0.0
+Local features only (94),0.346,0.028,-0.167
+No class weighting,0.54,0.035,0.027
+"No edges (GNN, identity graph)",0.537,0.014,0.024
+"Tree model, all features (166)",0.764,0.02,0.251
+"Tree model, local only (94)",0.69,0.015,0.177
